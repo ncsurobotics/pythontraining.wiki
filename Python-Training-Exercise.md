@@ -57,3 +57,28 @@ Welcome to the Python Training Exercise! Complete these exercises in one file to
 **Exercise 3:** Create a program that accepts a string and capitalizes the first letter of every word.
 
 **Exercise 4:** Create a program that accepts a string and calculates how many letters there are in the string.
+
+### Conditional Statements and Loops
+***
+
+**Exercise 1:** Print the first 10 natural numbers using a while loop.
+
+**Exercise 2:** Print the following patterning using a for loop.
+> 1 
+
+> 1 2 
+
+> 1 2 3 
+
+> 1 2 3 4 
+
+> 1 2 3 4 5
+
+**Exercise 3:** Reverse the following list using a for loop.
+
+`seaWolfList = [SW I, SW II, SW III, SW IV, SW V, SW VI, SW VII, SW III]`
+
+**Exercise 4:** Write a program that prints numbers 0 through 10 except for 4, 8, and 10.
+
+**Exercise 5:** Write a program that accepts a string and determines whether the string is of length 15 or not. If it is it should return True, if not it should return False.
+
