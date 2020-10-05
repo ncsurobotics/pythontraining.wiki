@@ -82,3 +82,13 @@ Welcome to the Python Training Exercise! Complete these exercises in one file to
 
 **Exercise 5:** Write a program that accepts a string and determines whether the string is of length 15 or not. If it is it should return True, if not it should return False.
 
+### Classes
+***
+
+**Exercise 1:** Write a class to convert an integer to a roman numeral.
+
+**Exercise 2:** Write a class to find the three elements that sum to zero from a set of n real numbers.
+
+**Exercise 3:** Write a class to reverse a string word by word.
+
+**Exercise 4:** Write a class to find a pair of elements (indices of the two numbers) from a given array whose sum equals a specific target number.
